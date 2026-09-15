@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/test.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/Classification.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/screen_loader.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/video.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/webcam_classification.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='images/icon.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/video.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/screen_loader.css') }}">
+    <style>
+      body {
+        background-size: cover;
+      }
+    </style>
+</head>
+<body>
+    <div id="features">
+        <h1 class="section-title"><span style="color: blue;">Individual Pose Detection</span></h1>
+        <br />
+        <br />
+        <br />
+        <div class="container" style="color: rgb(245, 245, 220)">
+            <div class="card-outer-container">
+                <div data-aos="fade-right" data-aos-duration="800" class="custom-card feature-card">
+                    <div class="card-body">
+                        <i class="fa-3x fas fa-file-signature mb-3" aria-hidden="true "></i>
+                        <br />
+                        <h5 class="card-title">1. Pranamasana</h5>
+                        <p class="card-text">
+                            Step1 – Stand tall in Pranamasana
+                            with hands joined
+                        </p>
+                        <a href="set"><button type="button" class="btn-green" id="set1-btn">
+                                start pose 1
+                            </button></a>
+                    </div>
+                </div>
+
+                <div data-aos="zoom-in" data-aos-duration="800" class="custom-card feature-card">
+                    <div class="card-body" style="color: rgb(245, 245, 220)">
+                        <strong
+                            ><i class="fa-3x fas fa-stopwatch mb-3" aria-hidden="true"></i
+                        ></strong>
+                        <br />
+                        <h5 class="card-title">2. Hasta Utthanasana</h5>
+                        <p class="card-text">
+                            Step2 – Inhale, stretch arms up & back in Hasta Utthanasana
+                        </p>
+                        <a href="set2"><button type="button" class="btn-green" id="set1-btn">
+                                start pose 2
+                            </button></a>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left" data-aos-duration="800" class="custom-card feature-card">
+                    <div class="card-body">
+                        <i class="fa-3x fas fa-info mb-3" aria-hidden="true"></i>
+                        <br />
+                        <h5 class="card-title">3. Hastapadasana</h5>
+                        <p class="card-text">
+                            Step3 – Exhale, bend forward into Hastapadasana
+                        </p>
+                        <a href="set3"><button type="button" class="btn-green" id="set1-btn">
+                                start pose 3
+                            </button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <div class="container">
+            <div class="card-outer-container">
+                <div data-aos="fade-right" data-aos-duration="800" class="custom-card feature-card">
+                    <div class="card-body">
+                        <i class="fa-3x fas fa-file-signature mb-3" aria-hidden="true "></i>
+                        <br />
+                        <h5 class="card-title">4. Ashwa Sanchalanasana</h5>
+                        <p class="card-text">
+                            Step4 – Inhale, step back right leg back into Ashwa Sanchalanasana
+                        </p>
+                        <a href="set4"><button type="button" class="btn-green" id="set1-btn">
+                                start pose 4
+                            </button></a>
+                    </div>
+                </div>
+
+                <div data-aos="zoom-in" data-aos-duration="800" class="custom-card feature-card">
+                    <div class="card-body">
+                        <strong
+                            ><i class="fa-3x fas fa-stopwatch mb-3" aria-hidden="true"></i
+                        ></strong>
+                        <br />
+                        <h5 class="card-title">5. Dandasana</h5>
+                        <p class="card-text">
+                            Step5 – Hold the breath, Transition to Chaturanga Dandasana by stepping both legs back
+                        </p>
+                        <a href="set5"><button type="button" class="btn-green" id="set1-btn">
+                                start pose 5
+                            </button></a>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left" data-aos-duration="800" class="custom-card feature-card">
+                    <div class="card-body">
+                        <i class="fa-3x fas fa-info mb-3" aria-hidden="true"></i>
+                        <br />
+                        <h5 class="card-title">6. Bhujangasana</h5>
+                        <p class="card-text">
+                            Step6 – Inhale, raise the chest up into Bhujangasana 
+                        </p>
+                        <a href="set6"><button type="button" class="btn-green" id="set1-btn">
+                                start pose 6
+                            </button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Additional line -->
+    <p style="text-align: center; color: black;">To complete the next 6 poses, start from pose 6 and follow the order to pose 1</p>
+    <script>
+        // Set background image dynamically using JavaScript
+        document.body.style.backgroundImage = "url('{{ url_for('static', filename='images/bg_image.jpg') }}')";
+    </script>
+</body>
+</html>

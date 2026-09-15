@@ -1,0 +1,45 @@
+﻿# Environments & Packages
+venv/
+env/
+ENV/
+.env
+.venv
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# Large files & Archives (>100MB)
+*.rar
+*.zip
+*.7z
+*.tar.gz
+project .rar
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+
+# Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.BIN/
+.DS_Store
+*.tmp
+~$*

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Pose Detection</title>
+    <style>
+        /* Container styles */
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center; /* Center items vertically */
+            margin: 20px auto;
+            max-width: 1200px; /* Limit container width */
+            padding: 0 20px;
+        }
+
+        .container img {
+            max-width: 45%; /* Limit image width */
+            height: auto; /* Maintain aspect ratio */
+        }
+
+        #videoContainer {
+            flex-grow: 1; /* Allow video container to grow */
+            margin-left: 20px; /* Add spacing between image and video */
+        }
+
+        #videoFeed1 {
+            width: 100%; /* Occupy full width of video container */
+            height: auto; /* Maintain aspect ratio */
+            max-width: 800px; /* Increase the maximum width */
+            max-height: 600px; /* Increase the maximum height */
+        }
+
+        /* Button styles */
+        #startButton {
+            display: block;
+            margin: 0 auto;
+            padding: 10px 20px;
+            background-color: #007bff; /* Blue color */
+            color: #fff; /* White text color */
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #startButton:hover {
+            background-color: #0056b3; /* Darker shade of blue on hover */
+        }
+
+        /* Additional content styles */
+        #poseInfo {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        #poseInfo h2 {
+            color: #007bff; /* Blue color for headings */
+        }
+
+        #poseInfo p {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center;">Live Pose Detection</h1>
+    <div class="container">
+        <img src="{{ url_for('static', filename='images/Surya-Namaskar1.jpeg') }}" alt="Surya Namaskar" id="suryaNamaskarImage">
+        <div id="videoContainer">
+            <img id="videoFeed1" src="{{ url_for('video_feed1') }}" alt="Video Feed">
+        </div>
+    </div>
+    <button id="startButton">Start Pose Detection</button>
+
+    <!-- Additional content about the pose -->
+    <div id="poseInfo">
+        <h2>About Pranamasana (Prayer Pose)</h2>
+        <p>Pranamasana is a simple yoga pose that serves as a starting position for many other yoga poses. It is also known as the Prayer Pose.</p>
+        <p>To perform Pranamasana:</p>
+        <ul>
+            <li>Stand at the front of your mat with your feet together.</li>
+            <li>Keep your spine erect and shoulders relaxed.</li>
+            <li>Bring your palms together in front of your chest in a prayer position.</li>
+            <li>Close your eyes and take a few deep breaths, focusing on your breath and centering yourself.</li>
+        </ul>
+        <p>Benefits of Pranamasana include:</p>
+        <ul>
+            <li>Calms the mind and reduces stress</li>
+            <li>Improves focus and concentration</li>
+            <li>Stretches the arms, shoulders, and chest</li>
+            <li>Helps in balancing the body and mind</li>
+        </ul>
+        <p>Practice Pranamasana at the beginning and end of your yoga sessions to center yourself and set an intention for your practice.</p>
+    </div>
+
+
+    <br>
+    <br>
+    <script>
+        // Function to start pose detection when button is clicked
+        document.getElementById('startButton').onclick = function () {
+            // Make an AJAX request to start the pose detection
+            var xhr = new XMLHttpRequest();
+            xhr.open('GET', '/start_pose_detection', true);
+            xhr.send();
+        };
+    </script>
+</body>
+
+</html>
